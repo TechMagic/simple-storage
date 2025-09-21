@@ -1,0 +1,20 @@
+{
+    "name": "simple-storage",
+    "version": "1.0.0",
+    "description": "A simple Solidity storage contract",
+    "scripts": {
+        "test": "npx hardhat test",
+        "deploy": "npx hardhat run scripts/deploy.js --network sepolia"
+    },
+    "devDependencies": {
+        "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+        "hardhat": "^2.26.3"
+    },
+    "main": "hardhat.config.js",
+    "directories": {
+        "test": "test"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}

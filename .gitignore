@@ -1,0 +1,35 @@
+# hardhat related
+artifacts/
+cache/
+
+# logs
+*.log
+logs/
+
+# tmp files
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+hardhat.config.js.bck0
+hardhat.config.js.bck1
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Node.js
+node_modules/
+npm-debug.log
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+
+# dotenv environment variables file
+.env
+.env.local
+.env.*.local        
+
